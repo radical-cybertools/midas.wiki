@@ -1,0 +1,35 @@
+###Meeting: 6th January 2017
+--------------------------
+
+- Spark - wokers. Check when the workers are registered  make sure that the whole cluster started running.
+- Break down timings. Time to Download Spark, Time to start cluster.
+- Same for kafka brokers. Query brokers via pykafka to find out that the brokers are registered on zookeeper
+- Experiments: spark & kafka startup time, throuput, latency.
+
+
+##comments
+----------
+- Lm_details are not available before  pilot is active, thus I can’t submit a CU because I need the zk and the broker’s url 
+- pykafka framework consumer doesn’t work, producer do work though
+kafka_consumer is bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning
+ —bootstrap-server doesn’t work on stampede, not recognized
+- I managed to start a consumer using zk  
+- direct stream using spark works fine.
+- Kafka client from confluent:
+https://github.com/confluentinc/confluent-kafka-python (from kafka website). Is this a good idea?
+
+--
+- Trying to run multi broker setup..
+kafka.common.KafkaException: Socket server failed to bind to c557-901:9095: Cannot assign requested address. 
+
+- login2.stampede(143)$ cat spark-tg829618-org.apache.spark.deploy.worker.Worker-1-c557-703.stampede.tacc.utexas.edu.out | grep daemon
+17/01/06 14:44:45 INFO Worker: Started daemon with process name: 84879@c557-703.stampede.tacc.utexas.edu
+- This is how i checked what time the workers stated and all started the same time (Checked with: 16,32,64 cores)
+
+-spark startup times: https://github.com/radical-cybertools/midas/blob/master/streaming/direct_wordcount/spark_startup.csv
+
+
+
+
+
+
