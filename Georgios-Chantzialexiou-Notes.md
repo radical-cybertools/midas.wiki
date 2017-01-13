@@ -39,6 +39,7 @@ kafka.common.KafkaException: Socket server failed to bind to c557-901:9095: Cann
 
 - I found an error in rp-spark. We set the wrong python in PYSPARK_PYTHON and the system can't locate the python modules that are loaded.   
 - WIP: I am running experiments to calculate the total time of completion of the new approach.
+source code: https://github.com/radical-cybertools/midas/tree/master/leaflet_finder/Spark/Spark-par-cc
 
 
 
