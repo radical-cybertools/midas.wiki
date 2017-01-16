@@ -42,6 +42,22 @@ kafka.common.KafkaException: Socket server failed to bind to c557-901:9095: Cann
 source code: https://github.com/radical-cybertools/midas/tree/master/leaflet_finder/Spark/Spark-par-cc
 
 
+meeting
+---------
+
+- study page 42 and start working on this use case
+https://docs.google.com/presentation/d/14IkSjTcZeo03tdiEncmCpn4mzSQsa7oBaKQ2fjXWCNc/edit
+- study training from sc'15
+here: https://github.com/radical-cybertools/supercomputing2015-tutorial
+and here: https://github.com/radical-cybertools/sc15-examples-devel
+
+
+
+- work on trace analysis using this tool: https://github.com/kayousterhout/trace-analysis
+
+
+
+
 
 
 
