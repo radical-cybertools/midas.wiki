@@ -52,8 +52,12 @@ here: https://github.com/radical-cybertools/supercomputing2015-tutorial
 and here: https://github.com/radical-cybertools/sc15-examples-devel
 
 
+work
+-------------
 
+- Total Time to Completion of leaflet finder  is faster if I  import numpy in every rdd.  (example: 1024 cores takes 4 minutes, and if I remove the import command takes 7) 
 - work on trace analysis using this tool: https://github.com/kayousterhout/trace-analysis
+
 
 
 
