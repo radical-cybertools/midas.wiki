@@ -19,8 +19,8 @@ kafka_consumer is bin/kafka-console-consumer.sh --bootstrap-server localhost:909
 https://github.com/confluentinc/confluent-kafka-python (from kafka website). Is this a good idea?
 
 --
-- Trying to run multi broker setup..
-kafka.common.KafkaException: Socket server failed to bind to c557-901:9095: Cannot assign requested address. 
+- <del> Trying to run multi broker setup..
+kafka.common.KafkaException: Socket server failed to bind to c557-901:9095: Cannot assign requested address. (DONE) <del>
 
 - login2.stampede(143)$ cat spark-tg829618-org.apache.spark.deploy.worker.Worker-1-c557-703.stampede.tacc.utexas.edu.out | grep daemon
 17/01/06 14:44:45 INFO Worker: Started daemon with process name: 84879@c557-703.stampede.tacc.utexas.edu
