@@ -61,6 +61,18 @@ work
 
 
 
+###Meeting: 20th January 2017
+------------------------------
+
+sc 2017
+- reduce slides to 12-15.
+- change distance calculation to cdist
+- try the same leaflet finder experiments on comet, and also try different partitions.
+- streaming experiments
+
+
+
+
 
 
 
