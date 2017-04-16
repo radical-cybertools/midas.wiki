@@ -4,4 +4,4 @@
 * Multiprocessing
 * Distributed
 
-ultithreading and Multiprocessing allows parallel execution on a single machine - Node or computer. The Distributed capabilities, allow execution over a different number of compute resources. 
+Multithreading and Multiprocessing allows parallel execution on a single machine - Node or computer. The Distributed capabilities, allow execution over a different number of compute resources. 
