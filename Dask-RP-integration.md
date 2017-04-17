@@ -10,7 +10,7 @@ Dask, through side-projects, supports a series of Resource Managers. Through DRM
 
 ## RADICAL-Pilot/Dask Comparison
 
-![](https://docs.google.com/drawings/d/1SubvgDlLgxtoaFchCqYfgO1cbMt-bfOA8UJkO2l4v3Y/pub?w=1009&h=232)
+![](https://docs.google.com/drawings/d/1SubvgDlLgxtoaFchCqYfgO1cbMt-bfOA8UJkO2l4v3Y/pub?w=1026&h=230)
 
 The above figure shows what type of resource management Dask and RADICAL-Pilot supports. One of the differences is how each framework treats the computational resources. Assume that a user wants to execute a workflow over 5 compute nodes of resource X which has a SLURM scheduler. Also, assume that she has a RADICAL-Pilot script and a Dask script and initiates the execution form a login node. Thus, the client - i.e. the part that knows the dependencies of the execution - lives on the login node. Dask, as far as we know, will submit 5 separate SLURM jobs. Each job will initiate a worker process. With RP, the user can select to either submit a 5=node single job or any combination of jobs that total to 5 nodes.
 
