@@ -14,9 +14,8 @@ Dask, through side-projects, supports a series of Resource Managers. Through DRM
 
 The above figure shows what type of resource management Dask and RADICAL-Pilot supports. One of the differences is how each framework treats the computational resources. Assume that a user wants to execute a workflow over 5 compute nodes of resource X which has a SLURM scheduler. Also, assume that she has a RADICAL-Pilot script and a Dask script and initiates the execution form a login node. Thus, the client - i.e. the part that knows the dependencies of the execution - lives on the login node. Dask, as far as we know, will submit 5 separate SLURM jobs. Each job will initiate a worker process. With RP, the user can select to either submit a 5=node single job or any combination of jobs that total to 5 nodes.
 
-Dask's scheduler can cater to adaptive loads, deploying more workers when needed and also cleaning workers when no longer necessary. Computations can be submitted to the cluster without initially creating workers.
-
-Launching tasks from tasks?  
+Dask's scheduler can cater to adaptive loads, deploying more workers when needed and also cleaning workers when no longer necessary. Computations can be submitted to the cluster without initially creating workers. Also, Dask collections make new graphs for updated computations and do not modify computations in place. It is expensive to make new copies if the task graph is very large. 
 
 ## The question
 At which level can/should RP and Dask be integrated? Should Dask be considered the workflow layer and RP the execution layer, thus being above RP in the software stack? Or should Dask be considered as an execution engine and RP to launch a Dask cluster and execute scripts, for example like we use Spark?
+
