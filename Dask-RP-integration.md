@@ -16,7 +16,7 @@ The above figure shows what type of resource management Dask and RADICAL-Pilot s
 
 Dask's scheduler can cater to adaptive loads, deploying more workers when needed and also cleaning workers when no longer necessary. Computations can be submitted to the cluster without initially creating workers. ~~Also, Dask collections make new graphs for updated computations and do not modify computations in place. It is expensive to make new copies if the task graph is very large.~~
 
-In order to understand Dask's adaptive way of handling workload, a toy workload similar to a binary tree with n levels can be used. So depending on the structure of the graph, we should see an increase in resource utilization followed by a decrease as the workload nears completion. 
+In order to understand Dask's adaptive way of handling workload, a toy workload task graph similar to a binary tree with n levels can be used. So depending on the structure of the graph, we should see an increase in the number of nodes followed by a decrease as the workload nears completion. 
 
 ## The question
 At which level can/should RP and Dask be integrated? Should Dask be considered the workflow layer and RP the execution layer, thus being above RP in the software stack? Or should Dask be considered as an execution engine and RP to launch a Dask cluster and execute scripts, for example like we use Spark?
