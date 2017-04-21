@@ -17,7 +17,7 @@ The above figure shows what type of resource management Dask and RADICAL-Pilot s
 Dask's scheduler can cater to adaptive loads, deploying more workers when needed and also cleaning workers when no longer necessary. Computations can be submitted to the cluster without initially creating workers. ~~Also, Dask collections make new graphs for updated computations and do not modify computations in place. It is expensive to make new copies if the task graph is very large.~~
 
 In order to understand Dask's adaptive way of handling workload, a toy workload task graph similar to a binary tree with n levels can be used. Since the task graph is computed bottom up, we should see an increase in the number of nodes utilized followed by a decrease as the workload nears completion. 
-This particular workload performs progressive matrix multiplication of 1000X1000 matrices as we move up the task graph. 
+This particular workload performs progressive matrix multiplication of 8 1000x1000 matrices and as we move up the task graph the results of the previous computation are used for the next step until we obtain a single matrix. 
 
 
 
