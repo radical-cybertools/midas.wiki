@@ -18,7 +18,7 @@ Dask's scheduler can cater to adaptive loads, deploying more workers when needed
 
 In order to understand Dask's adaptive way of handling workload, a toy workload task graph similar to a binary tree with n levels can be used. So depending on the structure of the graph, we should see an increase in the number of nodes utilized followed by a decrease as the workload nears completion. 
 
-![](https://drive.google.com/file/d/0B-PidluyKhdqM211LWxBS3J0dG8/view?usp=sharing)
+![](https://drive.google.com/open?id=0B-PidluyKhdqM211LWxBS3J0dG8)
 
 ## The question
 At which level can/should RP and Dask be integrated? Should Dask be considered the workflow layer and RP the execution layer, thus being above RP in the software stack? Or should Dask be considered as an execution engine and RP to launch a Dask cluster and execute scripts, for example like we use Spark?
