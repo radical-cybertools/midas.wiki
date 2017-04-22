@@ -19,10 +19,15 @@ Dask's scheduler can cater to adaptive loads, deploying more workers when needed
 In order to understand Dask's adaptive way of handling workload, a toy workload task graph similar to a binary tree with n levels is used. Since the task graph is computed bottom up, we should see an increase in the number of nodes utilized followed by a decrease as the workload nears completion.  
 This particular workload performs progressive matrix multiplication of 16 1000x1000 matrices and as we move up the task graph the results of previous computations are used for the next steps until we obtain a single matrix. This makes sure we have data dependencies in each stage.
 
-
-
 ![](https://github.com/radical-cybertools/midas/blob/master/Dask/dask_binarytree_workflow.png)
+
+Based on our understanding of the code, we expect to see single node jobs being submitted to the queue of the Supercomputer. In a sense the number of nodes that the Dask cluster has should look like:
+
+![](https://github.com/radical-cybertools/midas/blob/master/Dask/executionPattern.png)
+
+This is our expectation. We are setting up an experiment to verify this behavior.
 
 ## The question
 At which level can/should RP and Dask be integrated? Should Dask be considered the workflow layer and RP the execution layer, thus being above RP in the software stack? Or should Dask be considered as an execution engine and RP to launch a Dask cluster and execute scripts, for example like we use Spark?
 
+Assuming that the above is correct, we can start thinking of Dask as a workflow system. It already has capabilities to submit to several resource managers and - probably - adapt the parallel execution based on computational needs. The next step would be to add the distribution feature that RP can provide.
